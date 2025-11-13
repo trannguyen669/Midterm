@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Capacitor
+android/*
+!android/app/
+android/app/*
+!android/app/src/
+!android/app/build.gradle
+ios
+
+# Build outputs
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+
+# Gradle
+.gradle
+gradle/
+gradlew
+gradlew.bat
+
+# Documentation (keep these)
+!BUILD_APK.md
+!build-apk.ps1
+
+# Screenshots folder (keep for submission)
+!screenshots/

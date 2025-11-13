@@ -1,0 +1,8 @@
+{
+  "appId": "com.midterm.app",
+  "appName": "MidTerm",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

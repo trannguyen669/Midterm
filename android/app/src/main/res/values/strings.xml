@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MidTerm</string>
+    <string name="title_activity_main">MidTerm</string>
+    <string name="package_name">com.midterm.app</string>
+    <string name="custom_url_scheme">com.midterm.app</string>
+</resources>
